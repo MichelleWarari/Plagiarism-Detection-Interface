@@ -16,14 +16,9 @@ A beginner-friendly desktop app that compares two pieces of text and tells you h
 
 ## Screenshot
 
-*(Add a screenshot of the app here once you run it — drag an image into this section on GitHub or reference it like below)*
 <img width="960" height="504" alt="PlagiarismChecker1" src="https://github.com/user-attachments/assets/d9ed231e-2415-4005-866d-6b3a9c23f45f" />
 <img width="960" height="504" alt="PlagiarismChecker3" src="https://github.com/user-attachments/assets/7b88e2ab-9abf-4593-9656-811d2064d5a6" />
 <img width="960" height="504" alt="PlagiarismChecker2" src="https://github.com/user-attachments/assets/180cbc2e-2d1b-4d23-b4c4-f145f92d78cb" />
-
-```
-![App screenshot](screenshot.png)
-```
 
 ## Requirements
 
